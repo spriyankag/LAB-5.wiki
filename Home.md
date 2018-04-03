@@ -1,0 +1,11 @@
+Create an Ionic Application with blank template using Node JS terminal. Created a login and register page with email and password. After logging in, page directs to quiz page. Performed CRUD operations for quiz details that are stored in mongodb database.We used the Google Geolocation Cordova plugin to show the users current location.
+We are showing the latitude and longitude of the user where he is present
+
+
+1. Create an Ionic Application with blank template using Node JS terminal
+2. Created a login and register page with email and password.
+3. After logging in, page directs to quiz page.
+4. Performed CRUD operations for quiz details that are stored in mongodb database.
+5. We used the Google Geolocation Cordova plugin to show the users current location.
+6. We are showing the latitude and longitude of the user where 
+    he is present
